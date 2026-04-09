@@ -5,10 +5,12 @@ import Container from "@components/Container.astro";
 import AstroLogo from "@assets/images/astro-logo-light-gradient.png";
 import { Content as SampleMarkdown } from "@content/sample-markdown.md";
 import { Image } from "astro:assets";
+import Footer from "@components/Footer.astro"
 ---
 
 <Layout title="Astro Starter">
   <Container>
+    <div class="home">
  <div class="typing-container"></div>
                 <br><br>
       <p>C:\users\HostBot\Desktop>Welcome! 
@@ -28,9 +30,16 @@ import { Image } from "astro:assets";
     C:\users\HostBot\Desktop<br>
      C:\users\HostBot\Desktop>Evolution</p>
         </div>
+        <Footer/>
+      </div>
   </Container>
 </Layout>
 
 <style>
-  
+  .home{
+  color: #05FF00;
+  font-family: 'W95FA', sans-serif;
+  font-size: 1.1em;
+}
+
 </style>

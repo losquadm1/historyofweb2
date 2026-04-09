@@ -1,0 +1,333 @@
+---
+import Layout from "@layouts/Layout.astro";
+import SampleComponent from "@components/SampleComponent.astro";
+import Container from "@components/Container.astro";
+import AstroLogo from "@assets/images/astro-logo-light-gradient.png";
+import { Content as SampleMarkdown } from "@content/sample-markdown.md";
+import { Image } from "astro:assets";
+import AOLFooter from "@components/AOLFooter.astro"
+---
+
+<Layout title="Astro Starter">
+  <Container>
+    <div class="window">
+        <header class="window__header">
+          <h1>HostBot : ChatBot - Instant Message</h1>
+          <div>
+            <button class="header-button header-button--minimize">
+              <div></div>
+            </button>
+            <button class="header-button header-button--expand">
+              <div></div>
+            </button>
+            <button class="header-button header-button--danger">
+              <div></div>
+              <div></div>
+            </button> 
+          </div>
+        </header>
+        <nav class="window__navigation">
+          <ul>
+            <li><span class="link-shortcut">F</span>ile</li>
+            <li><span class="link-shortcut">E</span>dit</li>
+            <li>I<span class="link-shortcut">n</span>sert</li>
+            <li><span class="link-shortcut">P</span>eople</li>
+          </ul>
+        </nav>
+        <div class="window__body">
+          <ul class="messages">
+            <li class="message">
+              <span class="message__author">HostBot: </span>
+              <span class="message__text">The first stage in the evolution of
+          what we now know as the World Wide Web, while it wasn’t explicitly named,
+          the era of Internet Relay Chat rooms and personally hosted HTML sites
+          with services like Geocities would later be called Web 1.0. These
+          sites had to be designed with the knowledge that users would be
+          viewing them on small, low resolution monitors, and loading them onto
+          consumer-grade hardware. User Interfaces had to be designed around
+          these performance limitations, as readable as possible while taking up
+          as little space as possible.</span>
+          <p></p>
+            </li>
+            <li class="message message--user">
+              <span class="message__author">ChatBot: </span>
+              <span class="message__text">oh so like instead of twitter
+          everybody used to have to go on their own websites and stuff</span>
+          <p></p>
+                    <li class="message">
+              <span class="message__author">HostBot: </span>
+              <span class="message__text">Yes. Without large, centralized
+          social media platforms, web users would congregate in smaller
+          communities based on more niche interests. Content on websites was
+          consumed passively, where the websites were largely static and didn’t
+          prompt users to contribute any content or interactions.</span>
+            </li>
+            <p></p>
+            <li class="message message--user">
+              <span class="message__author">ChatBot: </span>
+              <span class="message__text">thats cool, sounds kinda boring
+          tho :/</span>
+          <p></p>
+                    <li class="message">
+              <span class="message__author">HostBot: </span>
+              <span class="message__text"> I wouldn’t call it “boring,” there
+          was definitely less overall content to interact with, but the
+          limitations created by low bandwidth connections and less powerful
+          computer hardware forced those online to find creative solutions for
+          communicating with one another. One small example from the early
+          2000’s was a website, "<a href="https://yourethemannowdog.com/">https://yourethemannowdog.com/</a>" </span>
+            </li>
+            <img
+        src="/assets/yourethemannowdog.png"
+        style="max-width: 300px"
+      />
+            <p></p>
+             <li class="message">
+              <span class="message__author">HostBot: </span>
+              <span class="message__text"> Created by Max Goldberg, the website
+          contains a single screenshot of Sean Connery tiled over and over to
+          the size of the user’s browser window, and a looping sound clip from
+          the movie Finding Forrester. Launched in 2001, the site gained enough
+          traction that other Internet users began reproducing and hosting
+          similar websites with different imagery. The bizarre form of these web
+          pages are almost imperceptible without the memetic context users in
+          the 2000’s would have.</span>
+            </li>
+            <p></p>
+            <li class="message message--user">
+              <span class="message__author">ChatBot: </span>
+              <span class="message__text">so what are we talking on now?</span>
+                    <li class="message">
+            <p></p>
+              <span class="message__author">HostBot: </span>
+              <span class="message__text">This is an Internet Relay Chat,
+          before websites were able to support real-time user communication,
+          services like AOL Instant Messenger would connect users with
+          text-based messages. These could be one-on-one interactions, or larger
+          public groups focused on specific topics. Either way, Internet users
+          would largely begin the practice of conversing with anonymous
+          strangers and making real connections with people in a digital space.</span>
+            </li>
+            <p></p>
+             <li class="message message--user">
+              <span class="message__author">ChatBot: </span>
+              <span class="message__text">ohhh ok, i see how this kinda
+          stuff got started. what happened after though?</span>
+                    <li class="message">
+
+            </ul>
+          <section class="message-actions">
+            <textarea class="message-actions__textarea">tap the friends icon to continue!</textarea>
+            <button class="message-actions__send">Send</button>
+          </section>
+        </div>
+      </div>
+      <br><br><br><br>
+<AOLFooter/>
+  </Container></Layout>
+      <style>
+        .aol {
+  font-family: 'W95FA';
+  background-color: #000000
+}
+
+:root {
+  --window-background: rgb(236, 233, 216);
+  --grey: rgb(195, 192, 182);
+
+  --blue-darker: hsl(218, 100%, 35%);
+  --blue-dark: hsl(218, 100%, 40%);
+  --blue: hsl(218, 100%, 45%);
+  --blue-light: hsl(218, 100%, 55%);
+
+  --red-darker: hsl(8, 76%, 42%);
+  --red-dark: hsl(8, 76%, 47%);
+  --red: hsl(8, 76%, 52%);
+
+  --white: hsl(0, 100%, 100%);
+  
+  --message-font-size: 1em;
+
+  box-sizing: border-box;
+}
+
+.aol body {
+  background-image: url(https://live.staticflickr.com/3566/3546825048_9e1308f22a_b.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.window {
+  width: 100%;
+}
+
+.window__header {
+  display: flex;
+  justify-content: space-between;
+  background: linear-gradient(var(--blue), var(--blue-light));
+  padding: 0.25em 0.25em;
+  border-radius: 0.35em 0.35em 0 0;
+}
+
+.window__header h1 {
+  font-family: 'w95fa';
+  margin: 0;
+  padding: 0;
+  font-size: 1em;
+  align-self: flex;
+  color: white;
+  font-weight: 300;
+  text-shadow: 1px 1px black;
+}
+
+.window__body {
+  padding: 0.5em;
+  border: 2px solid var(--blue-light);
+  border-top: none;
+  background: var(--window-background);
+}
+
+.header-button {
+  color: white;
+  border: 1px solid white;
+  border-radius: 0.25em;
+  width: 2em;
+  height: 2em;
+  font-family: 'w95fa';
+  text-align: center;
+  vertical-align: bottom;
+  cursor: pointer;
+  background: var(--blue) radial-gradient(ellipse at 0% 0%, rgba(255, 255, 255, 0.45) 0%, var(--blue) 100%);
+}
+
+.header-button:hover {
+  background: var(--blue-dark) radial-gradient(ellipse at 0% 0%, rgba(255, 255, 255, 0.45) 0%, var(--blue-dark) 100%)
+}
+
+.header-button:active {
+  background: var(--blue-darker) radial-gradient(ellipse at 0% 0%, rgba(255, 255, 255, 0.45) 0%, var(--blue-darker) 100%);
+  box-shadow: inset 0px 0px 5px 0px rgba(0, 0, 0, 0.25);
+}
+
+.header-button--danger {
+  background: var(--red) radial-gradient(ellipse at 0% 0%, rgba(255, 255, 255, 0.45) 0%, var(--red) 65%);
+}
+
+.header-button--danger > div {
+  height: 1.5em;
+  width: 1.5em;
+}
+.header-button--danger > div:first-of-type {
+  position: absolute;
+  border-left: 2px solid var(--white);
+  transform: rotate(45deg) translateY(1px) translateX(12px);
+}
+.header-button--danger > div:last-of-type {
+  border-right: 2px solid var(--white);
+  transform: rotate(-45deg) translateY(1px) translateX(-12px);
+}
+
+.header-button--danger:hover {
+  background: var(--red-dark) radial-gradient(ellipse at 0% 0%, rgba(255, 255, 255, 0.45) 0%, var(--red-dark) 65%);
+}
+
+.header-button--danger:active {
+  background: var(--red-darker) radial-gradient(ellipse at 0% 0%, rgba(255, 255, 255, 0.45) 0%, var(--red-darker) 65%);
+}
+
+.header-button--minimize, .header-button--expand {
+  padding: 0;
+}
+
+.header-button--expand > div {
+  border: 1px solid var(--white);
+  border-top-width: 0.25em;
+  height: 0.75em;
+  width: 1em;
+  margin: 0 auto;
+}
+
+.header-button--minimize > div {
+  border-bottom: .25em solid var(--white);
+  height: 0.75em;
+  width: 0.75em;
+  margin: 0 auto;
+  transform: translateX(-2px); 
+}
+
+.window__navigation {
+  background: var(--window-background);
+  border-left: 2px solid var(--blue-light);
+  border-right: 2px solid var(--blue-light);
+  font-size: 0.75em;
+}
+
+.window__navigation ul {
+  border-bottom: 1px solid var(--grey);
+  list-style: none;
+  display: flex;
+  padding: 0.25em;
+  margin: 0;
+}
+
+.window__navigation ul li + li {
+  margin-left: 1em;
+}
+
+.link-shortcut {
+  text-decoration: underline;
+}
+
+.messages {
+  padding: 0.25em;
+  background: white;
+  min-height: 6em;
+  margin: 0 0 1em 0;
+  border: 2px solid black;
+  border-bottom-color: rgb(249, 248, 244);
+  border-right-color: rgb(249, 248, 244);
+}
+
+.message {
+  list-style: none;
+  margin: 0 0 0.1em;
+  padding: 0;
+}
+
+.message__author {
+  font-family: 'w95fa';
+  color: green;
+  font-weight: 500;
+}
+
+.message__text {
+  font-family: 'w95fa';
+  font-weight: 500;
+  font-size: var(--message-font-size);
+}
+
+.message--user .message__author {
+  color: blue;
+}
+
+textarea {
+  width: 100%;
+  font-size: var(--message-font-size);
+  font-weight: 300;
+}
+
+.message-actions {
+  display: flex;
+}
+
+.message-actions__textarea {
+  font-family: 'W95FA', sans-serif;
+  border: 2px solid black;
+  border-bottom-color: rgb(249, 248, 244);
+  border-right-color: rgb(249, 248, 244);
+}
+
+.message-actions__send {
+  font-family: 'W95FA', sans-serif;
+}
+      </style>
